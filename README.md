@@ -1,6 +1,6 @@
-# Gestión de riesgos y continuidad de ciberseguridad (caso ficticio)
+## Gestión de riesgos y continuidad de ciberseguridad (caso ficticio)
 
-Registro de riesgos, análisis de impacto del negocio (BIA), plan de respuesta a incidentes y plan de continuidad de los servicios de seguridad para **"Banca Móvil Demo"**, el sistema ficticio diseñado en el proyecto [arquitectura-segura-banca-demo](https://github.com/viza11/arquitectura-segura-banca-demo).
+Registro de riesgos, análisis de impacto del negocio (BIA), plan de respuesta a incidentes y plan de continuidad de los servicios de seguridad para **"Vbank"**, el sistema ficticio diseñado en el proyecto [arquitectura-segura-banca-demo](https://github.com/viza11/arquitectura-segura-banca-demo).
 
 > **Aviso:** ejercicio de portafolio. El sistema, los servicios, los tiempos y los roles son inventados. No contiene información de ninguna empresa real.
 

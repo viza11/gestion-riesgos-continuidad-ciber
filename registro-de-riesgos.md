@@ -1,6 +1,6 @@
 # Registro de riesgos
 
-Sistema: Banca Móvil Demo (ficticio). Los riesgos se relacionan con las amenazas del [modelo de amenazas](https://github.com/viza11/arquitectura-segura-banca-demo/blob/main/docs/modelo-de-amenazas.md) cuando corresponde.
+Sistema: Vbank (ficticio). Los riesgos se relacionan con las amenazas del [modelo de amenazas](https://github.com/viza11/arquitectura-segura-banca-demo/blob/main/docs/modelo-de-amenazas.md) cuando corresponde.
 
 **Escala:** P (1 a 3) × I (1 a 3). Bajo: 1-2 · Medio: 3-4 · Alto: 6-9.
 **Tratamiento:** Mitigar (reducir), Aceptar (conscientemente), Transferir (por ejemplo, a un proveedor o seguro) o Evitar (eliminar la actividad).

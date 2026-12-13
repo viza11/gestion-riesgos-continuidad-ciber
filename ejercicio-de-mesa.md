@@ -1,4 +1,4 @@
-# Ejercicio de mesa: ransomware un viernes por la noche
+## Ejercicio de mesa: ransomware un viernes por la noche
 
 Un ejercicio de mesa (tabletop) simula un incidente **sin tocar sistemas reales**: el equipo lee el escenario y decide qué haría en cada momento. Su objetivo es encontrar huecos en el plan antes de que ocurra un incidente real.
 
@@ -27,4 +27,3 @@ Un ejercicio de mesa (tabletop) simula un incidente **sin tocar sistemas reales*
 | (Ejemplo) El plan no indica quién decide apagar un servicio | Gerencia | Definir la autoridad en el plan | |
 | | | | |
 
-> Cuando hagas este ejercicio por tu cuenta, responde cada pregunta por escrito y anota aquí los huecos que encuentres. Esos hallazgos propios son lo más valioso del proyecto.
